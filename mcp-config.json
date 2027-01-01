@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "lst-profile": {
+      "type": "streamableHttp",
+      "url": "https://lst-profile-684-027.diua-il.workers.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer REPLACE_WITH_YOUR_KEY"
+      }
+    }
+  }
+}
