@@ -4,7 +4,7 @@
       "type": "streamableHttp",
       "url": "https://lst-profile-684-027.diua-il.workers.dev/mcp",
       "headers": {
-        "Authorization": "Bearer REPLACE_WITH_YOUR_KEY"
+        "Authorization": "gexejEMw3HW8MBR8K4DVGwjbn21XZd8Gn9Dwa07dgjzFKuk_.83fefaadb72a78269d382675be0cf11a8312001fbd63e59ba4c086c209e153f1"
       }
     }
   }
